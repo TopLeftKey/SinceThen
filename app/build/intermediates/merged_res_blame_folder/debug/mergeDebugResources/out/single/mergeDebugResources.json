@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.example.sincethen.app-debug-4:/layout_activity_widget_config.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/layout/activity_widget_config.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/xml_sincethen_widget_large_info.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/xml/sincethen_widget_large_info.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/drawable_widget_bg_dark.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/drawable/widget_bg_dark.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/layout_widget_large.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/layout/widget_large.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/xml_sincethen_widget_small_info.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/xml/sincethen_widget_small_info.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/layout_widget_small.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/layout/widget_small.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.sincethen.app-debug-4:/drawable_widget_bg_light.xml.flat",
+        "source": "com.example.sincethen.app-main-6:/drawable/widget_bg_light.xml"
+    }
+]

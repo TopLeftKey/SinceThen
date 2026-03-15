@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SinceThen</string>
+    <string name="no_event_selected">No event selected</string>
+    <string name="tap_to_open">Tap to open app</string>
+    <string name="since_value">Since %1$s</string>
+    <string name="add_event_before_widget">Add an event in the app first.</string>
+    <string name="configure_widget">Configure widget</string>
+    <string name="widget_use_dark_theme">Use dark widget theme</string>
+    <string name="save_widget">Save widget</string>
+</resources>

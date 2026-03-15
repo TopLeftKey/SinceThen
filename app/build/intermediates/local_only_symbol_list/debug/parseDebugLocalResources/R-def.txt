@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+color gunmetal
+color ic_launcher_background
+color white
+color widget_dark_bg
+color widget_dark_text
+color widget_light_bg
+color widget_light_text
+drawable ic_launcher_foreground
+drawable widget_bg_dark
+drawable widget_bg_light
+id darkSwitch
+id eventSpinner
+id saveWidgetButton
+id widgetElapsed
+id widgetRoot
+id widgetTitle
+id widgetWhen
+layout activity_widget_config
+layout widget_large
+layout widget_small
+mipmap ic_launcher
+mipmap ic_launcher_round
+string add_event_before_widget
+string app_name
+string configure_widget
+string no_event_selected
+string save_widget
+string since_value
+string tap_to_open
+string widget_use_dark_theme
+style Theme.SinceThen
+xml sincethen_widget_large_info
+xml sincethen_widget_small_info

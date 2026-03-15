@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="gunmetal">#3A3F45</color>
+    <color name="ic_launcher_background">#2B2B2B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="widget_dark_bg">#2B2B2B</color>
+    <color name="widget_dark_text">#FFFFFF</color>
+    <color name="widget_light_bg">#F3F4F6</color>
+    <color name="widget_light_text">#151515</color>
+    <string name="add_event_before_widget">Add an event in the app first.</string>
+    <string name="app_name">SinceThen</string>
+    <string name="configure_widget">Configure widget</string>
+    <string name="no_event_selected">No event selected</string>
+    <string name="save_widget">Save widget</string>
+    <string name="since_value">Since %1$s</string>
+    <string name="tap_to_open">Tap to open app</string>
+    <string name="widget_use_dark_theme">Use dark widget theme</string>
+    <style name="Theme.SinceThen" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor" ns1:targetApi="l">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

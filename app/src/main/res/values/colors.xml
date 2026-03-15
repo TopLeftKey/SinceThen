@@ -1,0 +1,8 @@
+<resources>
+    <color name="widget_dark_bg">#2B2B2B</color>
+    <color name="widget_light_bg">#F3F4F6</color>
+    <color name="widget_dark_text">#FFFFFF</color>
+    <color name="widget_light_text">#151515</color>
+    <color name="gunmetal">#3A3F45</color>
+    <color name="white">#FFFFFF</color>
+</resources>

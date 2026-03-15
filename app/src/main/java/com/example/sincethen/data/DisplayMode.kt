@@ -1,0 +1,14 @@
+package com.example.sincethen.data
+
+enum class DisplayMode {
+    YEARS_DAYS_HOURS_MINUTES_SECONDS,
+    DAYS_HOURS_MINUTES_SECONDS,
+    HOURS_MINUTES_SECONDS,
+    MINUTES_SECONDS,
+    TOTAL_SECONDS,
+    TOTAL_MINUTES,
+    TOTAL_HOURS,
+    TOTAL_DAYS,
+    TOTAL_WEEKS,
+    CUSTOM
+}
